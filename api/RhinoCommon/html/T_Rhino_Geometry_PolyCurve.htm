@@ -109,7 +109,13 @@
             </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_ClosedCurveOrientation_3.htm">ClosedCurveOrientation(Vector3d)</a></td><td><div class="summary">
             Determines the orientation (counterclockwise or clockwise) of a closed, planar curve in a given plane.
             Only works with simple (no self intersections) closed, planar curves.
-            </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_ClosestPoint.htm">ClosestPoint(Point3d, Double<span id="LST1210ABE9_7"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST1210ABE9_7?cpp=%");</script>)</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_CloseGap.htm">CloseGap</a></td><td><div class="summary">
+            Modifies the end of the segment before a gap, the start of the segment after it, or both, so they meet.
+            Arc segments that need modifying are replaced with NURBS curves.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_CloseGaps.htm">CloseGaps</a></td><td><div class="summary">
+            Finds and closes all gaps between segments.
+            Arc segments that need modifying are replaced with NURBS curves.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_ClosestPoint.htm">ClosestPoint(Point3d, Double<span id="LST1210ABE9_7"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST1210ABE9_7?cpp=%");</script>)</a></td><td><div class="summary">
             Finds parameter of the point on a curve that is closest to testPoint.
             If the maximumDistance parameter is &gt; 0, then only points whose distance
             to the given point is &lt;= maximumDistance will be returned.  Using a 
@@ -246,7 +252,9 @@
             Passively reclaims unmanaged resources when the class user did not explicitly call Dispose().
             </div> (Inherited from <a href="T_Rhino_Runtime_CommonObject.htm">CommonObject</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_FindLocalInflection.htm">FindLocalInflection</a></td><td><div class="summary">
             Local minimization for point on a curve with tangent perpendicular to N.
-            </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_Fit.htm">Fit</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_FindNextGap.htm">FindNextGap</a></td><td><div class="summary">
+            Searches for a gap between segments, starting after a given segment.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_Fit.htm">Fit</a></td><td><div class="summary">
             Fits a new curve through an existing curve.
             </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_FrameAt.htm">FrameAt</a></td><td><div class="summary">Returns a 3d frame at a parameter.</div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /><img src="../icons/CodeExample.png" alt="Code example" title="Code example" /></td><td><a href="M_Rhino_Geometry_GeometryBase_GetBoundingBox_3.htm">GetBoundingBox(Boolean)</a></td><td><div class="summary">
             Bounding box solver. Gets the world axis aligned bounding box for the geometry.
@@ -288,7 +296,9 @@
             Gets user string from this geometry.
             </div> (Inherited from <a href="T_Rhino_Geometry_GeometryBase.htm">GeometryBase</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_GeometryBase_GetUserStrings.htm">GetUserStrings</a></td><td><div class="summary">
             Gets a copy of all (user key string, user value string) pairs attached to this geometry.
-            </div> (Inherited from <a href="T_Rhino_Geometry_GeometryBase.htm">GeometryBase</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_HasNurbsForm.htm">HasNurbsForm</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_GeometryBase.htm">GeometryBase</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_HasGapAt.htm">HasGapAt</a></td><td><div class="summary">
+            Determines if there is a gap between the end of a segment and the start of the next segment.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_HasNurbsForm.htm">HasNurbsForm</a></td><td><div class="summary">
             Does a NURBS curve representation of this curve exist?
             </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_InflectionPoints.htm">InflectionPoints<span id="LST1210ABE9_53"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST1210ABE9_53?cs=()|vb=|cpp=()|nu=()|fs=()");</script></a></td><td><div class="summary">
             Returns a curve's inflection points. An inflection point is a location on
@@ -298,7 +308,10 @@
             Returns a curve's inflection points. An inflection point is a location on
             a curve at which the sign of the curvature (i.e., the concavity) changes. 
             The curvature at these locations is always 0.
-            </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_IsArc.htm">IsArc<span id="LST1210ABE9_57"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST1210ABE9_57?cs=()|vb=|cpp=()|nu=()|fs=()");</script></a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_InsertSegment.htm">InsertSegment</a></td><td><div class="summary">
+            Inserts a copy of the curve into the polycurve without changing the new segment's geometry.
+            The polycurve's domain grows by the length of the new segment's domain.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_IsArc.htm">IsArc<span id="LST1210ABE9_57"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST1210ABE9_57?cs=()|vb=|cpp=()|nu=()|fs=()");</script></a></td><td><div class="summary">
             Test a curve to see if it can be represented by an arc or circle within RhinoMath.ZeroTolerance.
             </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_IsArc_1.htm">IsArc(Double)</a></td><td><div class="summary">
             Test a curve to see if it can be represented by an arc or circle within the given tolerance.
@@ -432,6 +445,11 @@
             1.0 equals the end of the curve. 
             </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_PolyCurveParameter.htm">PolyCurveParameter</a></td><td><div class="summary">
             Converts a segment curve parameter to a polycurve parameter.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_Prepend.htm">Prepend</a></td><td><div class="summary">
+            Prepends a copy of the curve and matches its end to the start of the polycurve.
+            If the end of the new segment cannot be moved, the start of the polycurve is moved instead.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_PrependSegment.htm">PrependSegment</a></td><td><div class="summary">
+            Prepends a copy of the curve to the polycurve without changing the new segment's geometry.
             </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_PullToBrepFace.htm">PullToBrepFace(BrepFace, Double)</a></td><td><div class="summary">
             Pulls this curve to a brep face and returns the result of that operation.
             </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_PullToMesh.htm">PullToMesh(Mesh, Double)</a></td><td><div class="summary">
@@ -448,6 +466,9 @@
             Explodes nested polycurve segments and reconstructs this curve from the shattered remains. 
             The result will have not have any PolyCurves as segments but it will have identical 
             locus and parameterization.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_PolyCurve_RemoveSegment.htm">RemoveSegment</a></td><td><div class="summary">
+            Removes a segment from the polycurve.
+            The polycurve's domain shrinks by the length of the removed segment's domain.
             </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Curve_RemoveShortSegments.htm">RemoveShortSegments</a></td><td><div class="summary">
             Looks for segments that are shorter than tolerance that can be removed. 
             Does not change the domain, but it will change the relative parameterization.
@@ -598,4 +619,4 @@
             and a PolyCurve all of whose segments are some form of 
             polyline. IsPolyline tests a curve to see if it can be 
             represented as a polyline.
-            </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr></table><a href="#PageHeader">Top</a></div><div class="collapsibleAreaRegion" id="seeAlsoSection"><span class="collapsibleRegionTitle" onclick="SectionExpandCollapse('ID6RB')" onkeypress="SectionExpandCollapse_CheckKey('ID6RB', event)" tabindex="0"><img id="ID6RBToggle" class="collapseToggle" src="../icons/SectionExpanded.png" />See Also</span></div><div id="ID6RBSection" class="collapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_Rhino_Geometry.htm">Rhino.Geometry Namespace</a></div></div></div></div><div id="pageFooter" class="pageFooter">Rhino 9.1.26315.13000 (2026-11-11)<br />Copyright © 2009-2026 Robert McNeel &amp; Associates<p><a href="https://discourse.mcneel.com/c/rhino-developer" target="_blank" rel="noopener noreferrer">Report wishes and bugs at discourse.mcneel.com</a></p> </div></body></html>
+            </div> (Inherited from <a href="T_Rhino_Geometry_Curve.htm">Curve</a>.)</td></tr></table><a href="#PageHeader">Top</a></div><div class="collapsibleAreaRegion" id="seeAlsoSection"><span class="collapsibleRegionTitle" onclick="SectionExpandCollapse('ID6RB')" onkeypress="SectionExpandCollapse_CheckKey('ID6RB', event)" tabindex="0"><img id="ID6RBToggle" class="collapseToggle" src="../icons/SectionExpanded.png" />See Also</span></div><div id="ID6RBSection" class="collapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_Rhino_Geometry.htm">Rhino.Geometry Namespace</a></div></div></div></div><div id="pageFooter" class="pageFooter">Rhino 9.2.26342.13000 (2026-12-08)<br />Copyright © 2009-2026 Robert McNeel &amp; Associates<p><a href="https://discourse.mcneel.com/c/rhino-developer" target="_blank" rel="noopener noreferrer">Report wishes and bugs at discourse.mcneel.com</a></p> </div></body></html>

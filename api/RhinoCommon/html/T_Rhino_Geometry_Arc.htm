@@ -65,10 +65,24 @@
             Gets the length of the arc. (Length = Radius * (subtended angle in radians)).
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_MidPoint.htm">MidPoint</a></td><td><div class="summary">
             Gets the mid-point of the arc.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_Normal.htm">Normal</a></td><td><div class="summary">
+            Gets the normal vector for this arc.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_Plane.htm">Plane</a></td><td><div class="summary">
             Gets or sets the plane in which this arc lies.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_Radius.htm">Radius</a></td><td><div class="summary">
             Gets or sets the radius of this arc.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_SectorArea.htm">SectorArea</a></td><td><div class="summary">
+            Gets the area of the arc's sector. The sector is the region bounded by the arc
+            and the line segments from the center to the arc's start and end points.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_SectorAreaCentroid.htm">SectorAreaCentroid</a></td><td><div class="summary">
+            Gets the area centroid of the arc's sector. The sector is the region bounded by the arc
+            and the line segments from the center to the arc's start and end points.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_SegmentArea.htm">SegmentArea</a></td><td><div class="summary">
+            Gets the area of the arc's segment. The segment is the region bounded by the arc
+            and the line segment from the arc's end point to its start point.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_SegmentAreaCentroid.htm">SegmentAreaCentroid</a></td><td><div class="summary">
+            Gets the area centroid of the arc's segment. The segment is the region bounded by the arc
+            and the line segment from the arc's end point to its start point.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_StartAngle.htm">StartAngle</a></td><td><div class="summary">
             Gets or sets the start angle (in Radians) for this arc segment.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_Arc_StartAngleDegrees.htm">StartAngleDegrees</a></td><td><div class="summary">
@@ -85,6 +99,8 @@
             Gets parameter on the arc closest to a test point.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_ClosestPoint.htm">ClosestPoint</a></td><td><div class="summary">
             Computes the point on an arc that is closest to a test point.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_DerivativeAt.htm">DerivativeAt</a></td><td><div class="summary">
+            Determines the value of the Nth derivative at a parameter.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_EpsilonEquals.htm">EpsilonEquals</a></td><td><div class="summary">
             Check that all values in other are within epsilon of the values in this
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Equals.htm">Equals(Arc)</a></td><td><div class="summary">
@@ -93,11 +109,24 @@
             Determines whether another object is an arc and has the same value as this arc.
             </div> (Overrides <span class="nolink">ValueType<span id="LST11BA45D2_0"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST11BA45D2_0?cs=.|vb=.|cpp=::|nu=.|fs=.");</script>Equals(Object)</span>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_GetHashCode.htm">GetHashCode</a></td><td><div class="summary">
             Computes a hash code for the present arc.
-            </div> (Overrides <span class="nolink">ValueType<span id="LST11BA45D2_1"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST11BA45D2_1?cs=.|vb=.|cpp=::|nu=.|fs=.");</script>GetHashCode<span id="LST11BA45D2_2"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST11BA45D2_2?cs=()|vb=|cpp=()|nu=()|fs=()");</script></span>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><span class="nolink">GetType</span></td><td><div class="summary">Gets the <span class="nolink">Type</span> of the current instance.</div> (Inherited from <span class="nolink">Object</span>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_PointAt.htm">PointAt</a></td><td><div class="summary">
+            </div> (Overrides <span class="nolink">ValueType<span id="LST11BA45D2_1"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST11BA45D2_1?cs=.|vb=.|cpp=::|nu=.|fs=.");</script>GetHashCode<span id="LST11BA45D2_2"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST11BA45D2_2?cs=()|vb=|cpp=()|nu=()|fs=()");</script></span>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><span class="nolink">GetType</span></td><td><div class="summary">Gets the <span class="nolink">Type</span> of the current instance.</div> (Inherited from <span class="nolink">Object</span>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_IsInPlane.htm">IsInPlane</a></td><td><div class="summary">
+            Evaluates whether or not the circle that is coincident with this arc
+            is co-planar with a given plane.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_IsLinear.htm">IsLinear</a></td><td><div class="summary">
+            Determines whether this arc is close enough to its chord to be treated as a line.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_PointAt.htm">PointAt</a></td><td><div class="summary">
             Gets the point at the given arc parameter.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Reverse.htm">Reverse</a></td><td><div class="summary">
             Reverses the orientation of the arc. Changes the domain from [a,b]
             to [-b,-a].
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Rotate.htm">Rotate(Double, Vector3d)</a></td><td><div class="summary">
+            Rotates the arc around an axis that starts at the arc's center.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Rotate_1.htm">Rotate(Double, Vector3d, Point3d)</a></td><td><div class="summary">
+            Rotates the arc around an axis that starts at the provided point.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Rotate_2.htm">Rotate(Double, Double, Vector3d)</a></td><td><div class="summary">
+            Rotates the arc around an axis that starts at the arc's center.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Rotate_3.htm">Rotate(Double, Double, Vector3d, Point3d)</a></td><td><div class="summary">
+            Rotates the arc around an axis that starts at the provided point.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_TangentAt.htm">TangentAt</a></td><td><div class="summary">
             Gets the tangent at the given parameter.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_ToNurbsCurve.htm">ToNurbsCurve<span id="LST11BA45D2_3"></span><script type="text/javascript">AddLanguageSpecificTextSet("LST11BA45D2_3?cs=()|vb=|cpp=()|nu=()|fs=()");</script></a></td><td><div class="summary">
@@ -107,6 +136,8 @@
             Create a uniform non-rational cubic NURBS approximation of an arc.
             </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><span class="nolink">ToString</span></td><td><div class="summary">Returns the fully qualified type name of this instance.</div> (Inherited from <span class="nolink">ValueType</span>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Transform.htm">Transform</a></td><td><div class="summary">
             Transforms the arc using a Transformation matrix.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Translate.htm">Translate</a></td><td><div class="summary">
+            Moves the arc.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_Arc_Trim.htm">Trim</a></td><td><div class="summary">
             Sets the arc's angle domain (in radians) to the specified interval, provided it is increasing and its length does not exceed 2.0 * Math.PI (plus a small tolerance).
             If the interval length exceeds 2.0 * Math.PI it will be clamped to exactly 2.0 * Math.PI. Returns true if the domain was set successfully, false otherwise.
@@ -116,4 +147,4 @@
             Determines whether two arcs have equal values.
             </div></td></tr><tr data="public;static;declared;notNetfw;"><td><img src="../icons/puboperator.gif" alt="Public operator" title="Public operator" /><img src="../icons/static.gif" alt="Static member" title="Static member" /></td><td><a href="M_Rhino_Geometry_Arc_op_Inequality.htm">Inequality</a></td><td><div class="summary">
             Determines whether two arcs have different values.
-            </div></td></tr></table><a href="#PageHeader">Top</a></div><div class="collapsibleAreaRegion" id="seeAlsoSection"><span class="collapsibleRegionTitle" onclick="SectionExpandCollapse('ID6RB')" onkeypress="SectionExpandCollapse_CheckKey('ID6RB', event)" tabindex="0"><img id="ID6RBToggle" class="collapseToggle" src="../icons/SectionExpanded.png" />See Also</span></div><div id="ID6RBSection" class="collapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_Rhino_Geometry.htm">Rhino.Geometry Namespace</a></div></div></div></div><div id="pageFooter" class="pageFooter">Rhino 9.1.26315.13000 (2026-11-11)<br />Copyright © 2009-2026 Robert McNeel &amp; Associates<p><a href="https://discourse.mcneel.com/c/rhino-developer" target="_blank" rel="noopener noreferrer">Report wishes and bugs at discourse.mcneel.com</a></p> </div></body></html>
+            </div></td></tr></table><a href="#PageHeader">Top</a></div><div class="collapsibleAreaRegion" id="seeAlsoSection"><span class="collapsibleRegionTitle" onclick="SectionExpandCollapse('ID6RB')" onkeypress="SectionExpandCollapse_CheckKey('ID6RB', event)" tabindex="0"><img id="ID6RBToggle" class="collapseToggle" src="../icons/SectionExpanded.png" />See Also</span></div><div id="ID6RBSection" class="collapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_Rhino_Geometry.htm">Rhino.Geometry Namespace</a></div></div></div></div><div id="pageFooter" class="pageFooter">Rhino 9.2.26342.13000 (2026-12-08)<br />Copyright © 2009-2026 Robert McNeel &amp; Associates<p><a href="https://discourse.mcneel.com/c/rhino-developer" target="_blank" rel="noopener noreferrer">Report wishes and bugs at discourse.mcneel.com</a></p> </div></body></html>

@@ -29,9 +29,17 @@
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_EdgeCount.htm">EdgeCount</a></td><td><div class="summary">
             Number of edges for this face. Note that EdgeCount is always the same
             as VertexCount. Two properties are provided simply for clarity.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_HasEdges.htm">HasEdges</a></td><td><div class="summary">
+            Gets true if the face has edges.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_HasSharpEdges.htm">HasSharpEdges</a></td><td><div class="summary">
+            Gets true if at least one of the face's edges is sharp.
             </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_Id.htm">Id</a></td><td><div class="summary">
             Unique id within the parent SubD for this item
-            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsDamaged.htm">IsDamaged</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_IsConvex.htm">IsConvex</a></td><td><div class="summary">
+            Gets true if the face's control net polygon is convex with respect to the plane ControlNetCenterFrame.
+            False also for a degenerate face (a zero <a href="P_Rhino_Geometry_SubDFace_ControlNetCenterNormal.htm">ControlNetCenterNormal</a>): test that first
+            when "not convex" and "cannot tell" must be told apart.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsDamaged.htm">IsDamaged</a></td><td><div class="summary">
             Returns true if the SubD component is damaged.
             </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsDeleted.htm">IsDeleted</a></td><td><div class="summary">
             Returns true if the SubD component is deleted.
@@ -45,16 +53,30 @@
             Returns true if the SubD component is selected.
             </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_LimitSurfaceCenterPoint.htm">LimitSurfaceCenterPoint</a></td><td><div class="summary">
             Get the limit surface point location at the center of the face
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_MaterialChannelIndex.htm">MaterialChannelIndex</a></td><td><div class="summary">
+            Gets the face's per-face material channel index (0 when none is set).
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_MaximumEdgeSharpness.htm">MaximumEdgeSharpness</a></td><td><div class="summary">
+            Gets the largest sharpness of the face's edges (0.0 when none is sharp).
             </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_ParentSubD.htm">ParentSubD</a></td><td><div class="summary">
             SubD that this component belongs to
             </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_PerFaceColor.htm">PerFaceColor</a></td><td><div class="summary">
             If per-face color is "Empty", then this face does not have a custom color
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_SharpEdgeCount.htm">SharpEdgeCount</a></td><td><div class="summary">
+            Gets the number of the face's edges that are sharp.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_SubdivisionPoint.htm">SubdivisionPoint</a></td><td><div class="summary">
+            Gets the face's subdivision point: the center point after one subdivision.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_SurfaceCenterFrame.htm">SurfaceCenterFrame</a></td><td><div class="summary">
             Get the limit surface tangent plane at the center of the face. 
             The plane's origin is the point on the limit surface at the center of the face.
             The plane's z axis is the limit surface normal vector at the center of the face.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_SurfaceCenterNormal.htm">SurfaceCenterNormal</a></td><td><div class="summary">
             Get the limit surface normal vector at the center of the face.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_TextureCenterPoint.htm">TextureCenterPoint</a></td><td><div class="summary">
+            Gets the average of the face's texture points.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_TexturePointsAreSet.htm">TexturePointsAreSet</a></td><td><div class="summary">
+            Gets true if the face has custom texture points.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_TexturePointsCapacity.htm">TexturePointsCapacity</a></td><td><div class="summary">
+            Gets the number of texture points the face can hold.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDFace_VertexCount.htm">VertexCount</a></td><td><div class="summary">
             Number of vertices for this face. Note that EdgeCount is always the same
             as VertexCount. Two properties are provided simply for clarity.
@@ -77,12 +99,18 @@
             same orientation, in the same SubD.
             </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDComponent_GetHashCode.htm">GetHashCode</a></td><td><div class="summary">
             Gets a hash code for this component.
-            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><span class="nolink">GetType</span></td><td><div class="summary">Gets the <span class="nolink">Type</span> of the current instance.</div> (Inherited from <span class="nolink">Object</span>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDComponent_ReverseComponentDirection.htm">ReverseComponentDirection</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><span class="nolink">GetType</span></td><td><div class="summary">Gets the <span class="nolink">Type</span> of the current instance.</div> (Inherited from <span class="nolink">Object</span>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDFace_IsPlanar.htm">IsPlanar</a></td><td><div class="summary">
+            Determines whether the face's control net polygon is planar.
+            False also for a degenerate face (a zero <a href="P_Rhino_Geometry_SubDFace_ControlNetCenterNormal.htm">ControlNetCenterNormal</a> or an invalid
+            <a href="P_Rhino_Geometry_SubDFace_ControlNetCenterPoint.htm">ControlNetCenterPoint</a>): test those first when "not planar" and "cannot tell" must be told apart.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDComponent_ReverseComponentDirection.htm">ReverseComponentDirection</a></td><td><div class="summary">
             Flips <a href="P_Rhino_Geometry_SubDComponent_ComponentDirection.htm">ComponentDirection</a> and returns this component, so it can be used
             inline where an oppositely oriented reference is wanted.
-            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDComponent_ToString.htm">ToString</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDFace_TexturePoint.htm">TexturePoint</a></td><td><div class="summary">
+            Gets one of the face's texture points.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDComponent_ToString.htm">ToString</a></td><td><div class="summary">
             Returns a string of the form "SubDEdge(+12)", naming the component type, the
             orientation it is referenced with, and its id.
             </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDFace_VertexAt.htm">VertexAt</a></td><td><div class="summary">
             Get a vertex that this face uses by index
-            </div></td></tr></table><a href="#PageHeader">Top</a></div><div class="collapsibleAreaRegion" id="seeAlsoSection"><span class="collapsibleRegionTitle" onclick="SectionExpandCollapse('ID5RB')" onkeypress="SectionExpandCollapse_CheckKey('ID5RB', event)" tabindex="0"><img id="ID5RBToggle" class="collapseToggle" src="../icons/SectionExpanded.png" />See Also</span></div><div id="ID5RBSection" class="collapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_Rhino_Geometry.htm">Rhino.Geometry Namespace</a></div></div></div></div><div id="pageFooter" class="pageFooter">Rhino 9.1.26315.13000 (2026-11-11)<br />Copyright © 2009-2026 Robert McNeel &amp; Associates<p><a href="https://discourse.mcneel.com/c/rhino-developer" target="_blank" rel="noopener noreferrer">Report wishes and bugs at discourse.mcneel.com</a></p> </div></body></html>
+            </div></td></tr></table><a href="#PageHeader">Top</a></div><div class="collapsibleAreaRegion" id="seeAlsoSection"><span class="collapsibleRegionTitle" onclick="SectionExpandCollapse('ID5RB')" onkeypress="SectionExpandCollapse_CheckKey('ID5RB', event)" tabindex="0"><img id="ID5RBToggle" class="collapseToggle" src="../icons/SectionExpanded.png" />See Also</span></div><div id="ID5RBSection" class="collapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_Rhino_Geometry.htm">Rhino.Geometry Namespace</a></div></div></div></div><div id="pageFooter" class="pageFooter">Rhino 9.2.26342.13000 (2026-12-08)<br />Copyright © 2009-2026 Robert McNeel &amp; Associates<p><a href="https://discourse.mcneel.com/c/rhino-developer" target="_blank" rel="noopener noreferrer">Report wishes and bugs at discourse.mcneel.com</a></p> </div></body></html>

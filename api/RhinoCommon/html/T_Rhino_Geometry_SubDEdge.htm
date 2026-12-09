@@ -10,15 +10,25 @@
             This is always false for vertices, and for edges and faces obtained directly from
             the parent SubD; it is only set on components reached through an oriented
             reference, such as the face on a given side of an oriented edge.
-            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_ControlNetLine.htm">ControlNetLine</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_ControlNetCenterPoint.htm">ControlNetCenterPoint</a></td><td><div class="summary">
+            Gets the average of the edge's two control net points.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_ControlNetLine.htm">ControlNetLine</a></td><td><div class="summary">
             Line representing the control net end points.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_DartCount.htm">DartCount</a></td><td><div class="summary">
+            Gets the number of the edge's end vertices that are dart vertices (0, 1 or 2).
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_FaceCount.htm">FaceCount</a></td><td><div class="summary">Number of faces for this edge.</div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_Id.htm">Id</a></td><td><div class="summary">
             Unique id within the parent SubD for this item
-            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsDamaged.htm">IsDamaged</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_IsCrease.htm">IsCrease</a></td><td><div class="summary">
+            Gets true if the edge is a crease (its tag is Crease).
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsDamaged.htm">IsDamaged</a></td><td><div class="summary">
             Returns true if the SubD component is damaged.
-            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsDeleted.htm">IsDeleted</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_IsDartCrease.htm">IsDartCrease</a></td><td><div class="summary">
+            Gets true if the edge is a crease and at least one of its end vertices is a dart vertex.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsDeleted.htm">IsDeleted</a></td><td><div class="summary">
             Returns true if the SubD component is deleted.
-            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsHidden.htm">IsHidden</a></td><td><div class="summary">
+            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_IsHardCrease.htm">IsHardCrease</a></td><td><div class="summary">
+            Gets true if the edge is a crease and both of its end vertices are crease or corner vertices.
+            </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsHidden.htm">IsHidden</a></td><td><div class="summary">
             Returns true if the SubD component is hidden.
             </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_IsHighlighted.htm">IsHighlighted</a></td><td><div class="summary">
             Returns true if the SubD component is highlighted.
@@ -29,6 +39,8 @@
             </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_IsSharp.htm">IsSharp</a></td><td><div class="summary">
             Gets true if this edge is smooth and has a nonzero sharpness.
             A crease edge is not a sharp edge.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_IsSmooth.htm">IsSmooth</a></td><td><div class="summary">
+            Gets true if the edge is smooth (its tag is Smooth or SmoothX).
             </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDComponent_ParentSubD.htm">ParentSubD</a></td><td><div class="summary">
             SubD that this component belongs to
             </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_RelativeFaceLeft.htm">RelativeFaceLeft</a></td><td><div class="summary">
@@ -51,7 +63,9 @@
             The getter reports <a href="P_Rhino_Geometry_SubDEdgeSharpness_Crease.htm">Crease</a> for a crease edge; use
             <a href="M_Rhino_Geometry_SubDEdge_GetSharpness_1.htm">GetSharpness(false)</a> to get
             <a href="P_Rhino_Geometry_SubDEdgeSharpness_Smooth.htm">Smooth</a> for creases instead.
-            </p></div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_Tag.htm">Tag</a></td><td><div class="summary">
+            </p></div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_SubdivisionPoint.htm">SubdivisionPoint</a></td><td><div class="summary">
+            Gets the edge's subdivision point: where its midpoint lands after one subdivision.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_Tag.htm">Tag</a></td><td><div class="summary">
             identifies the type of subdivision edge.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubproperty.gif" alt="Public property" title="Public property" /></td><td><a href="P_Rhino_Geometry_SubDEdge_VertexFrom.htm">VertexFrom</a></td><td><div class="summary">
             Start vertex for this edge.
@@ -64,6 +78,8 @@
             recomputed on next use.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDEdge_ComponentIndex.htm">ComponentIndex</a></td><td><div class="summary">
             Gets the component index of this edge.
+            </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDEdge_ControlNetCenterNormal.htm">ControlNetCenterNormal</a></td><td><div class="summary">
+            Gets the normal of the control net polygon of one of the faces attached to this edge.
             </div></td></tr><tr data="public;declared;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDEdge_EndSharpness.htm">EndSharpness</a></td><td><div class="summary">
             Gets the sharpness of this edge at one of its ends.
             </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDComponent_Equals_1.htm">Equals(Object)</a></td><td><div class="summary">
@@ -96,4 +112,4 @@
             </div></td></tr><tr data="public;inherited;notNetfw;"><td><img src="../icons/pubmethod.gif" alt="Public method" title="Public method" /></td><td><a href="M_Rhino_Geometry_SubDComponent_ToString.htm">ToString</a></td><td><div class="summary">
             Returns a string of the form "SubDEdge(+12)", naming the component type, the
             orientation it is referenced with, and its id.
-            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr></table><a href="#PageHeader">Top</a></div><div class="collapsibleAreaRegion" id="seeAlsoSection"><span class="collapsibleRegionTitle" onclick="SectionExpandCollapse('ID5RB')" onkeypress="SectionExpandCollapse_CheckKey('ID5RB', event)" tabindex="0"><img id="ID5RBToggle" class="collapseToggle" src="../icons/SectionExpanded.png" />See Also</span></div><div id="ID5RBSection" class="collapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_Rhino_Geometry.htm">Rhino.Geometry Namespace</a></div></div></div></div><div id="pageFooter" class="pageFooter">Rhino 9.1.26315.13000 (2026-11-11)<br />Copyright © 2009-2026 Robert McNeel &amp; Associates<p><a href="https://discourse.mcneel.com/c/rhino-developer" target="_blank" rel="noopener noreferrer">Report wishes and bugs at discourse.mcneel.com</a></p> </div></body></html>
+            </div> (Inherited from <a href="T_Rhino_Geometry_SubDComponent.htm">SubDComponent</a>.)</td></tr></table><a href="#PageHeader">Top</a></div><div class="collapsibleAreaRegion" id="seeAlsoSection"><span class="collapsibleRegionTitle" onclick="SectionExpandCollapse('ID5RB')" onkeypress="SectionExpandCollapse_CheckKey('ID5RB', event)" tabindex="0"><img id="ID5RBToggle" class="collapseToggle" src="../icons/SectionExpanded.png" />See Also</span></div><div id="ID5RBSection" class="collapsibleSection"><h4 class="subHeading">Reference</h4><div class="seeAlsoStyle"><a href="N_Rhino_Geometry.htm">Rhino.Geometry Namespace</a></div></div></div></div><div id="pageFooter" class="pageFooter">Rhino 9.2.26342.13000 (2026-12-08)<br />Copyright © 2009-2026 Robert McNeel &amp; Associates<p><a href="https://discourse.mcneel.com/c/rhino-developer" target="_blank" rel="noopener noreferrer">Report wishes and bugs at discourse.mcneel.com</a></p> </div></body></html>
